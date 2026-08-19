@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#030712] text-gray-100 antialiased font-sans selection:bg-blue-500/30;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-gray-900/60 backdrop-blur-md border border-gray-800 shadow-xl;
+  }
+  .glass-card {
+    @apply bg-gray-900/40 backdrop-blur-sm border border-gray-800/60 rounded-2xl shadow-lg;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gray-100 via-gray-200 to-gray-500;
+  }
+}
